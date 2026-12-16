@@ -1,0 +1,11 @@
+{
+  "name": "dither-rain",
+  "label": "Dither + Rain",
+  "description": "Drop in a picture, make a looping dithered GIF with rain.",
+  "icon": "Image",
+  "version": "0.2.0",
+  "tab": {
+    "hidden": true
+  },
+  "api": "plugin_api.py"
+}

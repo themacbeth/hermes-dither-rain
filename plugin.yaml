@@ -1,0 +1,10 @@
+name: dither-rain
+version: 0.2.0
+description: "Dither + Rain: drag in a picture and make a looping, ordered-dithered GIF with falling rain. One panel (Grade, Dither, Rain), runs entirely in Hermes Desktop with no server and no network."
+author: themacbeth
+kind: standalone
+manifest_version: 2
+api_version: 1
+license: MIT
+requires_hermes: ">=1.0.0"
+tags: [dither, pixel-art, gif, animation, image]
